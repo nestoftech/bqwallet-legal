@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – bqWallet</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #1a1a2e;
+      background: #f8f9fc;
+    }
+    .header {
+      background: #2D5470;
+      color: white;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .header h1 { font-size: 26px; font-weight: 600; margin-bottom: 6px; }
+    .header p { font-size: 13px; opacity: 0.75; }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #2D5470;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: #2D5470;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    p { margin-bottom: 10px; color: #444; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; color: #444; margin-bottom: 10px; }
+    ul li { margin-bottom: 6px; }
+    a { color: #2D5470; }
+    .highlight {
+      background: #eef4f9;
+      border-left: 3px solid #2D5470;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 12px 0;
+      font-size: 14px;
+      color: #2D5470;
+    }
+    .contact-box {
+      background: #2D5470;
+      color: white;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    .contact-box h2 { color: white; }
+    .contact-box h2::before { background: white; }
+    .contact-box p { color: rgba(255,255,255,0.85); }
+    .contact-box a { color: white; }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #999;
+      margin-top: 32px;
+    }
+
+    /* Romanian / English toggle */
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 20px 0 4px;
+    }
+    .lang-btn {
+      padding: 8px 24px;
+      border-radius: 20px;
+      border: 2px solid #2D5470;
+      background: white;
+      color: #2D5470;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: #2D5470;
+      color: white;
+    }
+    .lang-en, .lang-ro { display: none; }
+    .lang-en.visible, .lang-ro.visible { display: block; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Privacy Policy</h1>
+  <p>bqWallet · Last updated: June 2026</p>
+</div>
+
+<div class="container">
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('en')">English</button>
+    <button class="lang-btn" onclick="setLang('ro')">Română</button>
+  </div>
+
+  <!-- ========== ENGLISH ========== -->
+  <div class="lang-en visible" id="content-en">
+
+    <div class="card">
+      <h2>Introduction</h2>
+      <p>Welcome to bqWallet app. This Privacy Policy explains how we handle information when you use our mobile application, available on Google Play.</p>
+      <p>bqWallet is a barcode and QR code manager that allows you to scan, save and display barcodes and QR codes on your device. We are committed to protecting your privacy.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data We Do Not Collect</h2>
+      <p>bqWallet does <strong>NOT</strong>:</p>
+      <ul>
+        <li>Collect or store personal information on our servers</li>
+        <li>Require account registration or login</li>
+        <li>Transmit your barcode data to any external server</li>
+        <li>Track your location</li>
+        <li>Access your contacts, microphone, or files beyond what is needed</li>
+      </ul>
+      <div class="highlight">All barcode and QR code data you save is stored exclusively on your device.</div>
+    </div>
+
+    <div class="card">
+      <h2>Permissions We Request</h2>
+      <ul>
+        <li><strong>Camera</strong> — required to scan barcodes and QR codes.</li>
+        <li><strong>Internet</strong> — required to load advertisements via Google AdMob.</li>
+        <li><strong>Storage</strong> — required on older Android versions to access and save barcode images locally.</li>
+      </ul>
+      <p>No permission is used for any purpose beyond what is described above.</p>
+    </div>
+
+    <div class="card">
+      <h2>Advertising (Google AdMob)</h2>
+      <p>bqWallet displays advertisements provided by Google AdMob. To serve relevant ads, Google AdMob may collect:</p>
+      <ul>
+        <li>Advertising ID (Google Ad ID)</li>
+        <li>IP address (approximate location)</li>
+        <li>Device type, OS version, and screen size</li>
+        <li>App usage and interaction data</li>
+      </ul>
+      <p>This data is processed by Google according to their Privacy Policy at <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      <div class="highlight">EU/EEA users will be asked for consent before any personalized advertising data is collected.</div>
+      <p>You can opt out of personalized advertising at any time through your device's advertising settings or by visiting <a href="https://g.co/adsettings" target="_blank">g.co/adsettings</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>GDPR – Your Rights (EU/EEA Users)</h2>
+      <p>If you are in the EU/EEA, you have the right to:</p>
+      <ul>
+        <li>Access data collected about you</li>
+        <li>Request deletion of your data</li>
+        <li>Withdraw advertising consent at any time</li>
+        <li>Lodge a complaint with your local data protection authority</li>
+      </ul>
+      <p>For Google AdMob data, visit: <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Data Retention</h2>
+      <p>bqWallet does not collect personal data on our servers. Barcode data stored locally on your device can be deleted at any time by uninstalling the app or using the delete function within the app.</p>
+    </div>
+
+    <div class="card">
+      <h2>Children's Privacy</h2>
+      <p>bqWallet is not directed at children under the age of 13. We do not knowingly collect personal information from children.</p>
+    </div>
+
+    <div class="card">
+      <h2>Third-Party Services</h2>
+      <p>The app may allow you to share barcode content via any installed app. Once shared outside of bqWallet, content is subject to the privacy policies of those third-party services.</p>
+    </div>
+
+    <div class="card">
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page. Continued use of the App after changes constitutes acceptance of the revised policy.</p>
+    </div>
+
+    <div class="contact-box">
+      <h2>Contact Us</h2>
+      <p>If you have any questions or concerns regarding this Privacy Policy, please contact us:</p>
+      <p style="margin-top:12px">
+        <strong>Email:</strong> <a href="mailto:nestoftech.contact@gmail.com">nestoftech.contact@gmail.com</a><br/>
+        <strong>App:</strong> bqWallet — Barcode &amp; QR Manager
+      </p>
+    </div>
+
+  </div>
+
+  <!-- ========== ROMÂNĂ ========== -->
+  <div class="lang-ro" id="content-ro">
+
+    <div class="card">
+      <h2>Introducere</h2>
+      <p>Bun venit în aplicația bqWallet. Această Politică de confidențialitate explică modul în care gestionăm informațiile atunci când utilizați aplicația noastră mobilă, disponibilă pe Google Play.</p>
+      <p>bqWallet este un manager de coduri de bare și coduri QR care vă permite să scanați, salvați și afișați coduri pe dispozitivul dumneavoastră. Ne angajăm să vă protejăm confidențialitatea.</p>
+    </div>
+
+    <div class="card">
+      <h2>Date pe care nu le colectăm</h2>
+      <p>bqWallet <strong>NU</strong>:</p>
+      <ul>
+        <li>Colectează sau stochează date personale pe serverele noastre</li>
+        <li>Necesită înregistrarea unui cont sau autentificare</li>
+        <li>Transmite datele codurilor dumneavoastră către servere externe</li>
+        <li>Urmărește locația dumneavoastră</li>
+        <li>Accesează contactele, microfonul sau fișierele dincolo de ce este necesar</li>
+      </ul>
+      <div class="highlight">Toate datele despre coduri de bare și QR pe care le salvați sunt stocate exclusiv pe dispozitivul dumneavoastră.</div>
+    </div>
+
+    <div class="card">
+      <h2>Permisiuni solicitate</h2>
+      <ul>
+        <li><strong>Cameră</strong> — necesară pentru a scana coduri de bare și coduri QR.</li>
+        <li><strong>Internet</strong> — necesară pentru afișarea reclamelor prin Google AdMob.</li>
+        <li><strong>Stocare</strong> — necesară pe versiunile mai vechi de Android pentru accesarea și salvarea locală a imaginilor.</li>
+      </ul>
+      <p>Nicio permisiune nu este utilizată în alt scop decât cel descris mai sus.</p>
+    </div>
+
+    <div class="card">
+      <h2>Publicitate (Google AdMob)</h2>
+      <p>bqWallet afișează reclame furnizate de Google AdMob. Pentru a afișa reclame relevante, Google AdMob poate colecta:</p>
+      <ul>
+        <li>ID publicitar (Google Ad ID)</li>
+        <li>Adresa IP (locație aproximativă)</li>
+        <li>Tipul dispozitivului, versiunea OS și dimensiunea ecranului</li>
+        <li>Date privind utilizarea și interacțiunea cu aplicația</li>
+      </ul>
+      <p>Aceste date sunt procesate de Google conform Politicii lor de confidențialitate la <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      <div class="highlight">Utilizatorii din UE/SEE vor fi solicitați să-și dea consimțământul înainte de colectarea datelor pentru publicitate personalizată.</div>
+      <p>Puteți renunța la publicitatea personalizată în orice moment prin setările de publicitate ale dispozitivului sau vizitând <a href="https://g.co/adsettings" target="_blank">g.co/adsettings</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>GDPR – Drepturile dumneavoastră (utilizatori UE/SEE)</h2>
+      <p>Dacă vă aflați în UE/SEE, aveți dreptul de a:</p>
+      <ul>
+        <li>Accesa datele colectate despre dumneavoastră</li>
+        <li>Solicita ștergerea datelor dumneavoastră</li>
+        <li>Retrage consimțământul publicitar în orice moment</li>
+        <li>Depune o plângere la autoritatea locală de protecție a datelor</li>
+      </ul>
+      <p>Pentru datele Google AdMob, vizitați: <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Retenția datelor</h2>
+      <p>bqWallet nu colectează date personale pe serverele noastre. Datele despre coduri stocate local pe dispozitivul dumneavoastră pot fi șterse oricând prin dezinstalarea aplicației sau folosind funcția de ștergere din aplicație.</p>
+    </div>
+
+    <div class="card">
+      <h2>Confidențialitatea copiilor</h2>
+      <p>bqWallet nu este destinat copiilor sub 13 ani. Nu colectăm în mod intenționat date personale de la copii.</p>
+    </div>
+
+    <div class="card">
+      <h2>Servicii terțe</h2>
+      <p>Aplicația vă poate permite să partajați conținutul codurilor prin orice aplicație instalată. Odată partajat în afara bqWallet, conținutul este supus politicilor de confidențialitate ale acelor servicii terțe.</p>
+    </div>
+
+    <div class="card">
+      <h2>Modificări ale acestei politici</h2>
+      <p>Putem actualiza această Politică de confidențialitate din când în când. Orice modificări vor fi reflectate pe această pagină. Utilizarea continuă a aplicației după modificări constituie acceptarea politicii revizuite.</p>
+    </div>
+
+    <div class="contact-box">
+      <h2>Contactați-ne</h2>
+      <p>Dacă aveți întrebări sau nelămuriri privind această Politică de confidențialitate, vă rugăm să ne contactați:</p>
+      <p style="margin-top:12px">
+        <strong>Email:</strong> <a href="mailto:nestoftech.contact@gmail.com">nestoftech.contact@gmail.com</a><br/>
+        <strong>App:</strong> bqWallet — Barcode &amp; QR Manager
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p>© 2026 bqWallet. All rights reserved.</p>
+    <p style="margin-top: 4px;">Last updated: June 2026</p>
+  </div>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('content-en').classList.remove('visible');
+    document.getElementById('content-ro').classList.remove('visible');
+    document.getElementById('content-' + lang).classList.add('visible');
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
